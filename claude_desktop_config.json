@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "csv-mcp-server": {
+      "command": "uv",
+      "args": ["run", "C:\\Local-MCP-Servers\\CSV-MCP\\run_server.py"],
+      "env": {
+        "CSV_STORAGE_PATH": ".",
+        "CSV_MAX_FILE_SIZE": "100",
+        "CSV_BACKUP_ENABLED": "true",
+        "CSV_SUPPORT_ABSOLUTE_PATHS": "true"
+      }
+    }
+  }
+}
