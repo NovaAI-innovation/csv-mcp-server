@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server for comprehensive CSV file management using stdio transport exclusively. This server provides tools for creating, editing, analyzing, and managing CSV files using the MCP protocol over standard input/output.
 
+<a href="https://glama.ai/mcp/servers/@NovaAI-innovation/csv-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@NovaAI-innovation/csv-mcp-server/badge" alt="CSV Server MCP server" />
+</a>
+
 ## Features
 
 - **File Management**: Create, read, update, and delete CSV files
